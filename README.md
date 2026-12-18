@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Lucas 👋</h1>
 <h3 align="center">Back-end Engineer · C# / .NET · Python</h3>
-<p align="center">🎓 Postgraduate in .NET Software Architecture · FIAP</p>
+<p align="center">🎓 Postgraduate in .NET Software Architecture · FIAP (in progress)</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasalves-backend"><img src="https://img.shields.io/badge/LinkedIn-lucasalves--backend-0A66C2?logo=linkedin&logoColor=white" /></a>
