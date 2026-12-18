@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Lucas 👋</h1>
 <h3 align="center">Back-end Engineer · C# / .NET · Python</h3>
+<p align="center">🎓 Postgraduate in .NET Software Architecture · FIAP</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasalves-backend"><img src="https://img.shields.io/badge/LinkedIn-lucasalves--backend-0A66C2?logo=linkedin&logoColor=white" /></a>
@@ -24,24 +25,6 @@ Lately I've been focused on **putting AI to work inside back-end systems**: agen
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?logo=anthropic&logoColor=white)
-
-### 💼 Experience
-
-**Back-end Developer** · Better Now Tecnologia, allocated to Alelo · *Oct 2024 – present*
-- Background jobs in C#/.NET for an internal Test Data Management platform: generating and validating test data and bank files for payment systems.
-- CNAB file processing, Oracle databases, payment APIs and RabbitMQ messaging.
-
-**Software Engineer** · Pagare Instituição de Pagamentos · *Oct 2022 – Oct 2024*
-- Production payment systems processing thousands of transactions a month: **PIX, credit cards and boletos**.
-- Built a **cashback feature in "coins"** for a large client's cards, redeemable at major partner retailers.
-
-**IT Support Analyst** · Hospital das Clínicas da FMUSP · *May 2021 – Oct 2022*
-
-### 🎓 Education
-
-- **Postgraduate in .NET Software Architecture** · *in progress*
-- **FIAP**
-- **ETEC** · Technical Qualification in IT
 
 ### 🚀 Featured projects
 
