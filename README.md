@@ -37,7 +37,7 @@ Lately I've been focused on **putting AI to work inside back-end systems**: agen
 | 🤖 [**ReviewPilot**](https://github.com/LuuucasDev/ReviewPilot) | AI code reviewer for GitHub pull requests | Signed webhooks · diff line mapping · background worker |
 | 🧾 [**InvoiceLens**](https://github.com/LuuucasDev/InvoiceLens) | Reads invoices from PDFs/photos and verifies every number | Claude vision · deterministic validation · review queue |
 | 🎫 [**TicketTriage**](https://github.com/LuuucasDev/TicketTriage) | Support triage: classify, prioritise, draft replies, route | PII redaction before the LLM · guardrails · eval gate |
-| 🧾 [**CnabInsight**](https://github.com/LuuucasDev/CnabInsight) | Validates CNAB 240/400 bank files and explains errors | Declarative layouts · 20+ rules · LGPD-aware masking |
+| 🏛️ [**CnabInsight**](https://github.com/LuuucasDev/CnabInsight) | Validates CNAB 240/400 bank files and explains errors | Declarative layouts · 20+ rules · LGPD-aware masking |
 
 All projects run on **.NET 10 (LTS)**, ship with **automated tests, Docker and GitHub Actions**, and include an **offline demo mode**: you can clone and run them without any API key.
 
